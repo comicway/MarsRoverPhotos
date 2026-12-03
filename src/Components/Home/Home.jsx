@@ -39,7 +39,7 @@ const Home = () => {
                 setMaxDate('');
                 return; 
             }
-            const API_KEY = 'M9RpgIfPIE5CK0shTYQKszNHYurqSM6buLB7M14w';
+            const API_KEY = import.meta.env.VITE_NASA_API_KEY;
             const manifestUrl = `https://api.nasa.gov/mars-photos/api/v1/manifests/${roverName}?api_key=${API_KEY}`;
 
             try {
